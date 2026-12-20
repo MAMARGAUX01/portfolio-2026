@@ -43,6 +43,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #fff;
 .lace{background-color:#fff;background-image:radial-gradient(circle,#392f29 1.5px,transparent 2px),radial-gradient(circle,#392f29 1.5px,transparent 2px);background-size:12px 12px;background-position:0 0,6px 6px;border-radius:4px}
 .strip{background:#fff;border-radius:4px}
 .s-clip{object-fit:contain}
+.s-lace{object-fit:fill}
 .elastic{background:#f2cbe5;border-radius:3px}
 .title{margin:0;color:#e6cda1;font-family:"Kapakana",cursive;font-size:min(8.89vw,128px);line-height:1;white-space:nowrap}
 .sub{margin:0;color:#e6cda1;font-size:min(1.39vw,20px);letter-spacing:.3em;white-space:nowrap}
@@ -58,22 +59,22 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #fff;
 .strip .s-p3{top:66.4%}
 .s-cover{left:10.42%;top:13.33%;width:79.17%;height:71.11%}
 @media (max-width:720px){.s-cover{left:6.15%;top:8.53%;width:87.69%;height:59.24%}}
-.s-lace{left:13.61%;top:18.89%;width:13.19%;height:60.00%}
-@media (max-width:720px){.s-lace{left:10.26%;top:10.90%;width:24.62%;height:39.10%}}
+.s-lace{left:10.42%;top:18.89%;width:19.58%;height:60.00%}
+@media (max-width:720px){.s-lace{left:7.18%;top:10.90%;width:32.82%;height:39.10%}}
 .s-strip{left:16.39%;top:21.78%;width:7.64%;height:55.56%}
 @media (max-width:720px){.s-strip{left:13.33%;top:11.85%;width:20.51%;height:37.44%}}
-.s-clip{left:64.93%;top:10.67%;width:4.17%;height:13.11%}
-@media (max-width:720px){.s-clip{left:69.74%;top:9.95%;width:9.23%;height:8.29%}}
+.s-clip{left:62.85%;top:9.56%;width:8.33%;height:13.33%}
+@media (max-width:720px){.s-clip{left:67.18%;top:6.64%;width:14.36%;height:6.64%}}
 .s-elastic{left:10.28%;top:57.78%;width:79.03%;height:0.67%}
 @media (max-width:720px){.s-elastic{left:6.15%;top:66.35%;width:87.69%;height:0.71%}}
-.s-pen{left:63.61%;top:36.67%;width:13.19%;height:36.22%}
-@media (max-width:720px){.s-pen{left:68.72%;top:52.13%;width:17.95%;height:16.59%}}
-.s-buds{left:54.17%;top:58.44%;width:13.89%;height:31.44%}
-@media (max-width:720px){.s-buds{left:9.23%;top:69.91%;width:35.90%;height:23.46%}}
-.s-neck{left:32.64%;top:58.44%;width:9.72%;height:15.78%}
-@media (max-width:720px){.s-neck{left:50.26%;top:71.09%;width:23.08%;height:10.90%}}
-.s-charms{left:43.19%;top:58.44%;width:7.64%;height:12.22%}
-@media (max-width:720px){.s-charms{left:75.90%;top:73.46%;width:17.95%;height:8.29%}}
+.s-pen{left:63.61%;top:36.67%;width:13.19%;height:32.33%}
+@media (max-width:720px){.s-pen{left:68.72%;top:52.13%;width:17.95%;height:12.68%}}
+.s-buds{left:54.17%;top:57.78%;width:12.50%;height:32.67%}
+@media (max-width:720px){.s-buds{left:9.23%;top:68.72%;width:30.77%;height:23.22%}}
+.s-neck{left:32.64%;top:58.44%;width:11.11%;height:27.22%}
+@media (max-width:720px){.s-neck{left:48.72%;top:71.09%;width:23.08%;height:16.35%}}
+.s-charms{left:43.19%;top:58.44%;width:7.64%;height:15.56%}
+@media (max-width:720px){.s-charms{left:75.90%;top:72.27%;width:17.95%;height:10.55%}}
 .s-bottomlace{left:0.00%;top:90.00%;width:100.00%;height:7.78%}
 @media (max-width:720px){.s-bottomlace{left:0.00%;top:93.84%;width:100.00%;height:4.27%}}
 .s-bottombar{left:0.00%;top:97.78%;width:100.00%;height:2.22%}
