@@ -45,15 +45,15 @@
     update();
   });
 
-  var folders = document.querySelectorAll('.folder');
+  var folders = document.querySelectorAll('.citem');
   function closeFolders() {
     folders.forEach(function (o) {
       o.classList.remove('open');
-      o.querySelector('.ftab').setAttribute('aria-expanded', 'false');
+      o.querySelector('.ctab').setAttribute('aria-expanded', 'false');
     });
   }
   folders.forEach(function (f) {
-    var tab = f.querySelector('.ftab');
+    var tab = f.querySelector('.ctab');
     tab.addEventListener('click', function () {
       var open = f.classList.contains('open');
       closeFolders();
