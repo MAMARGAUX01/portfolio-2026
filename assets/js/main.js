@@ -46,11 +46,24 @@
   });
 
   var folders = document.querySelectorAll('.folder');
-  folders.forEach(function (f) {
-    f.addEventListener('click', function () {
-      var open = f.getAttribute('aria-expanded') === 'true';
-      folders.forEach(function (o) { o.setAttribute('aria-expanded', 'false'); });
-      f.setAttribute('aria-expanded', open ? 'false' : 'true');
+  function closeFolders() {
+    folders.forEach(function (o) {
+      o.classList.remove('open');
+      o.querySelector('.ftab').setAttribute('aria-expanded', 'false');
     });
+  }
+  folders.forEach(function (f) {
+    var tab = f.querySelector('.ftab');
+    tab.addEventListener('click', function () {
+      var open = f.classList.contains('open');
+      closeFolders();
+      if (!open) {
+        f.classList.add('open');
+        tab.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && menu.hidden) { closeFolders(); }
   });
 })();
