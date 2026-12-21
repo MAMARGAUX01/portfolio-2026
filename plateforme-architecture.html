@@ -17,15 +17,17 @@
 <link rel="stylesheet" href="assets/css/style.css">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 </head>
-<body class="inner">
+<body class="inner case">
 <a class="skip" href="#contenu">Aller au contenu</a>
 <header class="topbar">
 <a class="lang" href="en/plateforme-architecture.html" hreflang="en" lang="en" aria-label="Read this page in English"><span aria-current="true">FR</span> | <span >EN</span></a>
 <button class="burger" type="button" aria-expanded="false" aria-controls="sommaire"><span class="burger-bars" aria-hidden="true"></span><span class="burger-text">Menu</span></button>
 </header>
 <div class="sommaire" id="sommaire" role="dialog" aria-modal="true" aria-labelledby="sommaire-titre" hidden>
-<div class="sommaire-page">
 <button class="sommaire-close" type="button">Fermer</button>
+<div class="sommaire-card">
+<img src="assets/img/carnet-sommaire.webp" alt="" width="900" height="1269">
+<div class="sommaire-content">
 <h2 id="sommaire-titre">Sommaire</h2>
 <nav aria-label="Sommaire"><ol class="toc">
 <li><a href="index.html"><span class="t-label">Accueil</span><span class="t-dots" aria-hidden="true"></span><span class="t-page">1</span></a></li>
@@ -38,35 +40,23 @@
 </ol></nav>
 </div>
 </div>
+</div>
 <main id="contenu">
-<article class="page">
+<a class="back" href="index.html">← Retour au carnet</a>
+<header class="case-head">
 <p class="stamp">Entrée n°01</p>
+<ul class="tags"><li>Étude de cas UX</li><li>Recherche</li><li>Prototype</li><li>Solo</li></ul>
 <h1>Plateforme de gestion de projets en architecture d&#x27;intérieur</h1>
+<p class="sub">Simplifier la relation entre designer d'intérieur et client, de la V1 à la V2.</p>
+</header>
 <div class="hero"><div class="compare" data-compare>
-<div class="compare-stage"><img src="assets/img/plateforme-v1.webp" alt="Maquette de la première version de la plateforme" width="1000" height="375" loading="lazy">
-<div class="compare-top"><img src="assets/img/plateforme-v2.webp" alt="Maquette de la seconde version de la plateforme" width="1000" height="375" loading="lazy"></div>
+<div class="compare-stage"><img src="assets/img/plateforme-v1.webp" alt="Maquette de la première version de la plateforme" width="1000" height="375">
+<div class="compare-top"><img src="assets/img/plateforme-v2.webp" alt="Maquette de la seconde version de la plateforme" width="1000" height="375"></div>
 <span class="compare-tag compare-tag-l">Version 1</span><span class="compare-tag compare-tag-r">Version 2</span></div>
 <label class="compare-label">Comparer les deux versions<input type="range" min="0" max="100" value="50" class="compare-range"></label></div></div>
 <dl class="meta"><div><dt>Rôle</dt><dd>UX/UI designer</dd></div><div><dt>Outils</dt><dd>Figma</dd></div><div><dt>Durée</dt><dd>Plusieurs semaines, deux versions</dd></div><div><dt>Type</dt><dd>Application web, prototype</dd></div></dl>
-<p class="lead">Comment concevoir une plateforme simple et transparente qui améliore la communication entre le designer et son client, tout en allégeant la charge administrative du studio ?</p>
-
-<section><h2>Contexte</h2>
-<p>Un projet d'architecture d'intérieur dure plusieurs mois et réunit de nombreux interlocuteurs&nbsp;: le client, le designer, les artisans, les fournisseurs. Dans le studio où j'ai été apprentie, tout passe par des appels, des e-mails et des tableurs. Le client ne sait pas toujours où en est son projet, et l'équipe passe un temps précieux à répondre aux mêmes questions.</p></section>
-<section><h2>Ma démarche</h2>
-<p>J'ai commencé par observer le fonctionnement du studio, puis j'ai mené des entretiens informels avec les designers et des clients. J'ai aussi comparé des outils existants&nbsp;: Asana, Monday, Notion, Houzz Pro et Studio Designer.</p>
-<ul><li>Constat 1&nbsp;: les outils généralistes sont trop complexes pour un client qui n'est pas du métier.</li><li>Constat 2&nbsp;: les outils du secteur sont pensés pour le studio, pas pour la relation avec le client.</li><li>Constat 3&nbsp;: l'angoisse du client vient surtout du manque de visibilité sur les étapes à venir.</li></ul></section>
-<section><h2>L'évolution, de la V1 à la V2</h2>
-<p>La première version regroupait beaucoup d'informations sur un même écran. Les tests auprès de l'équipe ont montré qu'il fallait hiérarchiser&nbsp;: une seule action principale par écran, un vocabulaire du quotidien, une frise de projet toujours visible. Faites glisser le curseur pour comparer.</p>
-
-<ol class="timeline"><li><strong>V1</strong> Écrans denses, navigation par onglets, vocabulaire interne au studio.</li><li><strong>Tests</strong> Observation de l'équipe, retours sur la lisibilité et le nombre de clics.</li><li><strong>V2</strong> Tableau de bord simplifié, prise de rendez-vous, frise du projet, messages regroupés.</li></ol></section>
-<section><h2>La solution</h2>
-<p>La plateforme repose sur trois piliers&nbsp;: la prise de rendez-vous, un tableau de bord qui résume l'état du projet, et une frise chronologique qui montre ce qui est fait et ce qui reste à venir.</p>
-
-<h3>Avantages</h3><ul><li>Le client voit l'avancement sans avoir à demander.</li><li>Le studio centralise les échanges et gagne du temps administratif.</li></ul>
-<h3>Limites</h3><ul><li>Le prototype est de moyenne fidélité&nbsp;: il doit encore être testé avec de vrais clients.</li><li>La gestion des fournisseurs n'est pas couverte.</li><li>L'usage mobile sur chantier reste à explorer.</li></ul></section>
-<section><h2>Ce que j'en retiens</h2><p>Un bon outil rassure avant de faire gagner du temps. Rendre visible la suite du projet réduit l'inquiétude du client plus sûrement que n'importe quelle notification.</p></section>
+<section class="sec"><p class="eyebrow"><span>01</span> Contexte</p><h2>Un projet de plusieurs mois, beaucoup d'interlocuteurs</h2><p class="text">Un projet d'architecture d'intérieur dure plusieurs mois et réunit de nombreux interlocuteurs&nbsp;: le client, le designer, les artisans, les fournisseurs. Dans le studio où j'ai été apprentie, tout passe par des appels, des e-mails et des tableurs. Le client ne sait pas toujours où en est son projet, et l'équipe passe un temps précieux à répondre aux mêmes questions.</p></section><section class="sec"><p class="eyebrow"><span>02</span> Problématique</p><h2>La question de départ</h2><p class="lead">Comment concevoir une plateforme simple et transparente qui améliore la communication entre le designer et son client, tout en allégeant la charge administrative du studio&nbsp;?</p></section><section class="sec"><p class="eyebrow"><span>03</span> Recherche et démarche</p><h2>Observer, écouter, comparer</h2><div class="cards"><div class="card"><h3>Observation du studio</h3><p>J'ai observé le quotidien de l'équipe&nbsp;: appels, e-mails et tableurs se partagent le suivi des projets.</p></div><div class="card"><h3>Entretiens informels</h3><p>Des échanges avec des designers et des clients pour comprendre ce qui inquiète et ce qui prend du temps.</p></div><div class="card"><h3>Analyse concurrentielle</h3><p>Comparaison d'Asana, Monday, Notion, Houzz Pro et Studio Designer.</p></div></div></section><section class="sec"><p class="eyebrow"><span>04</span> Enseignements clés</p><h2>Ce que la recherche a montré</h2><ol class="insights"><li><span class="num" aria-hidden="true">1</span><strong>Trop complexe pour le client.</strong> Les outils généralistes demandent une prise en main que le client n'a pas.</li><li><span class="num" aria-hidden="true">2</span><strong>Pensés pour le studio.</strong> Les outils du secteur organisent le travail interne, pas la relation avec le client.</li><li><span class="num" aria-hidden="true">3</span><strong>Voir pour se rassurer.</strong> L'inquiétude du client vient surtout du manque de visibilité sur les étapes à venir.</li></ol></section><section class="sec"><p class="eyebrow"><span>05</span> Solution</p><h2>Trois piliers, deux versions</h2><div class="cards"><div class="card"><p class="stamp">Prise de rendez-vous</p><p>Le client réserve un échange sans passer par une chaîne d'e-mails.</p></div><div class="card"><p class="stamp">Tableau de bord</p><p>Un résumé de l'état du projet&nbsp;: ce qui est fait, ce qui est en cours.</p></div><div class="card"><p class="stamp">Frise du projet</p><p>Une chronologie qui montre ce qui reste à venir.</p></div></div><ol class="timeline"><li><strong>V1</strong>Écrans denses, navigation par onglets, vocabulaire interne au studio.</li><li><strong>Tests</strong>Observation de l'équipe, retours sur la lisibilité et le nombre de clics.</li><li><strong>V2</strong>Tableau de bord simplifié, prise de rendez-vous, frise du projet, messages regroupés.</li></ol><div class="grid2"><div class="card card-plain"><h3>Avantages</h3><ul><li>Le client voit l'avancement sans avoir à demander.</li><li>Le studio centralise les échanges et gagne du temps administratif.</li></ul></div><div class="card card-plain"><h3>Limites</h3><ul><li>Prototype de moyenne fidélité&nbsp;: il doit encore être testé avec de vrais clients.</li><li>La gestion des fournisseurs n'est pas couverte.</li><li>L'usage mobile sur chantier reste à explorer.</li></ul></div></div></section><section class="sec"><p class="eyebrow"><span>06</span> Bilan et apprentissages</p><h2>Rassurer avant de faire gagner du temps</h2><blockquote class="pull">Un bon outil rassure avant de faire gagner du temps.</blockquote><div class="cards cards-pink"><div class="card"><h3>Point de départ</h3><p>La V1 regroupait beaucoup d'informations sur un même écran.</p></div><div class="card"><h3>Décision de design</h3><p>Une seule action principale par écran, un vocabulaire du quotidien, une frise toujours visible.</p></div><div class="card"><h3>Suite</h3><p>Tester avec de vrais clients, couvrir les fournisseurs et explorer l'usage mobile.</p></div></div></section>
 <nav class="pagenav" aria-label="Pages"><a class="pn pn-prev" href="index.html" rel="prev"><span>←</span> Page précédente<br><strong>Accueil</strong></a><a class="pn pn-next" href="livre-cuisine.html" rel="next">Page suivante <span>→</span><br><strong>Livre de cuisine illustré</strong></a></nav>
-</article>
 </main>
 <footer class="foot"><p>© 2026 Margaux Isambert · Portfolio réalisé dans le cadre du M1 DGI, UPHF</p></footer>
 <script src="assets/js/main.js"></script>

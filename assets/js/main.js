@@ -2,7 +2,6 @@
   var burger = document.querySelector('.burger');
   var menu = document.getElementById('sommaire');
   var closeBtn = document.querySelector('.sommaire-close');
-  var root = document.documentElement;
 
   function focusables() {
     return menu.querySelectorAll('a[href], button');
@@ -44,5 +43,14 @@
     function update() { top.style.clipPath = 'inset(0 0 0 ' + range.value + '%)'; }
     range.addEventListener('input', update);
     update();
+  });
+
+  var folders = document.querySelectorAll('.folder');
+  folders.forEach(function (f) {
+    f.addEventListener('click', function () {
+      var open = f.getAttribute('aria-expanded') === 'true';
+      folders.forEach(function (o) { o.setAttribute('aria-expanded', 'false'); });
+      f.setAttribute('aria-expanded', open ? 'false' : 'true');
+    });
   });
 })();

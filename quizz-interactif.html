@@ -17,15 +17,17 @@
 <link rel="stylesheet" href="assets/css/style.css">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 </head>
-<body class="inner">
+<body class="inner case">
 <a class="skip" href="#contenu">Aller au contenu</a>
 <header class="topbar">
 <a class="lang" href="en/quizz-interactif.html" hreflang="en" lang="en" aria-label="Read this page in English"><span aria-current="true">FR</span> | <span >EN</span></a>
 <button class="burger" type="button" aria-expanded="false" aria-controls="sommaire"><span class="burger-bars" aria-hidden="true"></span><span class="burger-text">Menu</span></button>
 </header>
 <div class="sommaire" id="sommaire" role="dialog" aria-modal="true" aria-labelledby="sommaire-titre" hidden>
-<div class="sommaire-page">
 <button class="sommaire-close" type="button">Fermer</button>
+<div class="sommaire-card">
+<img src="assets/img/carnet-sommaire.webp" alt="" width="900" height="1269">
+<div class="sommaire-content">
 <h2 id="sommaire-titre">Sommaire</h2>
 <nav aria-label="Sommaire"><ol class="toc">
 <li><a href="index.html"><span class="t-label">Accueil</span><span class="t-dots" aria-hidden="true"></span><span class="t-page">1</span></a></li>
@@ -38,28 +40,19 @@
 </ol></nav>
 </div>
 </div>
+</div>
 <main id="contenu">
-<article class="page">
+<a class="back" href="index.html">← Retour au carnet</a>
+<header class="case-head">
 <p class="stamp">Entrée n°03</p>
-<h1>Quizz interactif : « Es-tu aussi swag que tu penses l&#x27;être ? »</h1>
-<div class="hero"><figure><img src="assets/img/couverture-quizz.webp" alt="Couverture du projet : « Test ton swag », un téléphone rose entouré de cœurs" width="1200" height="675"></figure></div>
+<ul class="tags"><li>Prototype interactif</li><li>UX/UI</li><li>Figma</li><li>V1 puis V2</li></ul>
+<h1>Quizz interactif&nbsp;: «&nbsp;Es-tu aussi swag que tu penses l&#x27;être&nbsp;?&nbsp;»</h1>
+<p class="sub">Un quizz de type BuzzFeed, du ludique au partageable.</p>
+</header>
+<div class="hero"><figure><img src="assets/img/couverture-quizz.webp" alt="Couverture du projet&nbsp;: «&nbsp;Test ton swag&nbsp;», un téléphone rose entouré de cœurs" width="1200" height="675" loading="lazy"></figure></div>
 <dl class="meta"><div><dt>Rôle</dt><dd>UX/UI designer, prototypage</dd></div><div><dt>Outils</dt><dd>Figma</dd></div><div><dt>Durée</dt><dd>Deux versions</dd></div><div><dt>Type</dt><dd>Prototype interactif</dd></div></dl>
-<p class="lead">Comment rendre un quizz assez ludique pour qu'on aille jusqu'au résultat, et assez clair pour qu'on le partage ?</p>
-
-<section><h2>Contexte</h2>
-<p>Inspiré des quizz de BuzzFeed, ce prototype pose une série de questions légères. Le score total place la personne dans l'un des trois profils&nbsp;: GenZ, Millenial ou Boomer.</p></section>
-<section><h2>Ma démarche</h2>
-<p>La première version fonctionnait mais manquait de rythme&nbsp;: les écrans se ressemblaient et la progression n'était pas assez visible. La seconde version ajoute une barre de progression, des retours visuels sur les choix et des écrans de résultat plus expressifs.</p>
-<ul><li>Un parcours linéaire&nbsp;: question, choix, question suivante.</li><li>Un calcul du score qui détermine le profil.</li><li>Un écran de résultat à partager.</li></ul>
-<figure><img src="assets/img/quizz-ecrans.webp" alt="Écrans du quizz&nbsp;: question, choix de réponse et résultat" width="1197" height="230" loading="lazy"></figure></section>
-<section><h2>Le prototype</h2>
-<p>Le prototype est cliquable ci-dessous. <a href="https://www.figma.com/design/tvxH4zWtjG3TJU2UzB0GSI/May-Margaux-Flora--Quizz?node-id=537-6854" rel="noopener">Ouvrir dans Figma</a>.</p>
-<div class="embed"><iframe src="https://embed.figma.com/design/tvxH4zWtjG3TJU2UzB0GSI/May-Margaux-Flora--Quizz?node-id=537-6854&embed-host=share" title="Prototype Figma du quizz interactif" loading="lazy" allowfullscreen></iframe></div></section>
-<section><h2>Solution, avantages et limites</h2>
-<h3>Avantages</h3><ul><li>Un parcours court et facile à comprendre.</li><li>Des résultats qui donnent envie de refaire le test.</li></ul>
-<h3>Limites</h3><ul><li>Le calcul du score est simulé dans le prototype.</li><li>Les contrastes de certains écrans sont à revoir pour l'accessibilité.</li></ul></section>
+<section class="sec"><p class="eyebrow"><span>01</span> Contexte</p><h2>Un quizz inspiré de BuzzFeed</h2><p class="text">Inspiré des quizz de BuzzFeed, ce prototype pose une série de questions légères. Le score total place la personne dans l'un des trois profils&nbsp;: GenZ, Millenial ou Boomer.</p></section><section class="sec"><p class="eyebrow"><span>02</span> Problématique</p><h2>La question de départ</h2><p class="lead">Comment rendre un quizz assez ludique pour qu'on aille jusqu'au résultat, et assez clair pour qu'on le partage&nbsp;?</p></section><section class="sec"><p class="eyebrow"><span>03</span> Recherche et démarche</p><h2>Les codes du quizz</h2><div class="cards"><div class="card"><h3>Les codes BuzzFeed</h3><p>Des questions légères, des résultats identifiables et faciles à partager.</p></div><div class="card"><h3>Un score simple</h3><p>Le total des points place dans l'un des trois profils&nbsp;: GenZ, Millenial ou Boomer.</p></div><div class="card"><h3>Un parcours linéaire</h3><p>Question, choix, question suivante, puis résultat.</p></div></div></section><section class="sec"><p class="eyebrow"><span>04</span> Enseignements clés</p><h2>Ce que la V1 a montré</h2><ol class="insights"><li><span class="num" aria-hidden="true">1</span><strong>Le rythme avant tout.</strong> Des écrans trop semblables font décrocher.</li><li><span class="num" aria-hidden="true">2</span><strong>Montrer la progression.</strong> Une barre de progression donne envie d'aller au bout.</li><li><span class="num" aria-hidden="true">3</span><strong>Récompenser chaque choix.</strong> Un retour visuel sur chaque réponse rend le parcours vivant.</li></ol></section><section class="sec"><p class="eyebrow"><span>05</span> Solution</p><h2>De la V1 à la V2</h2><div class="cards"><div class="card"><p class="stamp">V1</p><p>Un parcours fonctionnel, mais peu rythmé.</p></div><div class="card"><p class="stamp">V2</p><p>Barre de progression, retours visuels sur les choix et écrans de résultat plus expressifs.</p></div><div class="card"><p class="stamp">Résultats</p><p>Trois profils, GenZ, Millenial ou Boomer, pensés pour être partagés.</p></div></div><figure><img src="assets/img/quizz-ecrans.webp" alt="Écrans du quizz&nbsp;: question, choix de réponse et résultat" width="1197" height="230" loading="lazy"></figure><p><a href="https://www.figma.com/design/tvxH4zWtjG3TJU2UzB0GSI/May-Margaux-Flora--Quizz?node-id=537-6854" rel="noopener">Ouvrir dans Figma</a></p><div class="embed"><iframe src="https://embed.figma.com/design/tvxH4zWtjG3TJU2UzB0GSI/May-Margaux-Flora--Quizz?node-id=537-6854&embed-host=share" title="Prototype Figma du quizz interactif" loading="lazy" allowfullscreen></iframe></div><div class="grid2"><div class="card card-plain"><h3>Avantages</h3><ul><li>Un parcours court et facile à comprendre.</li><li>Des résultats qui donnent envie de refaire le test.</li></ul></div><div class="card card-plain"><h3>Limites</h3><ul><li>Le calcul du score est simulé dans le prototype.</li><li>Les contrastes de certains écrans sont à revoir pour l'accessibilité.</li></ul></div></div></section><section class="sec"><p class="eyebrow"><span>06</span> Bilan et apprentissages</p><h2>Le rythme fait le quizz</h2><blockquote class="pull">Un quizz réussi se joue autant sur le rythme que sur les questions.</blockquote><div class="cards cards-pink"><div class="card"><h3>Point de départ</h3><p>Une V1 fonctionnelle, mais des écrans trop semblables.</p></div><div class="card"><h3>Décision de design</h3><p>Ajouter une progression visible et des retours sur chaque choix.</p></div><div class="card"><h3>Suite</h3><p>Calculer le vrai score et améliorer les contrastes.</p></div></div></section>
 <nav class="pagenav" aria-label="Pages"><a class="pn pn-prev" href="livre-cuisine.html" rel="prev"><span>←</span> Page précédente<br><strong>Livre de cuisine illustré</strong></a><a class="pn pn-next" href="embellie.html" rel="next">Page suivante <span>→</span><br><strong>L&#x27;Embellie, journal positif</strong></a></nav>
-</article>
 </main>
 <footer class="foot"><p>© 2026 Margaux Isambert · Portfolio réalisé dans le cadre du M1 DGI, UPHF</p></footer>
 <script src="assets/js/main.js"></script>

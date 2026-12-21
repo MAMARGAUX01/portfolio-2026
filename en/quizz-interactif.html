@@ -17,15 +17,17 @@
 <link rel="stylesheet" href="../assets/css/style.css">
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
 </head>
-<body class="inner">
+<body class="inner case">
 <a class="skip" href="#contenu">Skip to content</a>
 <header class="topbar">
 <a class="lang" href="../quizz-interactif.html" hreflang="fr" lang="fr" aria-label="Lire cette page en français"><span >FR</span> | <span aria-current="true">EN</span></a>
 <button class="burger" type="button" aria-expanded="false" aria-controls="sommaire"><span class="burger-bars" aria-hidden="true"></span><span class="burger-text">Menu</span></button>
 </header>
 <div class="sommaire" id="sommaire" role="dialog" aria-modal="true" aria-labelledby="sommaire-titre" hidden>
-<div class="sommaire-page">
 <button class="sommaire-close" type="button">Close</button>
+<div class="sommaire-card">
+<img src="../assets/img/carnet-sommaire.webp" alt="" width="900" height="1269">
+<div class="sommaire-content">
 <h2 id="sommaire-titre">Contents</h2>
 <nav aria-label="Contents"><ol class="toc">
 <li><a href="index.html"><span class="t-label">Home</span><span class="t-dots" aria-hidden="true"></span><span class="t-page">1</span></a></li>
@@ -38,28 +40,19 @@
 </ol></nav>
 </div>
 </div>
+</div>
 <main id="contenu">
-<article class="page">
+<a class="back" href="index.html">← Back to the notebook</a>
+<header class="case-head">
 <p class="stamp">Entry no. 03</p>
+<ul class="tags"><li>Interactive prototype</li><li>UX/UI</li><li>Figma</li><li>V1 then V2</li></ul>
 <h1>Interactive quiz: “Are you as swag as you think you are?”</h1>
-<div class="hero"><figure><img src="../assets/img/couverture-quizz.webp" alt="Project cover: “Test ton swag”, a pink phone surrounded by hearts" width="1200" height="675"></figure></div>
+<p class="sub">A BuzzFeed-style quiz, from playful to shareable.</p>
+</header>
+<div class="hero"><figure><img src="../assets/img/couverture-quizz.webp" alt="Project cover: “Test ton swag”, a pink phone surrounded by hearts" width="1200" height="675" loading="lazy"></figure></div>
 <dl class="meta"><div><dt>Role</dt><dd>UX/UI designer, prototyping</dd></div><div><dt>Tools</dt><dd>Figma</dd></div><div><dt>Duration</dt><dd>Two versions</dd></div><div><dt>Type</dt><dd>Interactive prototype</dd></div></dl>
-<p class="lead">How can a quiz be playful enough that people reach the result, and clear enough that they share it?</p>
-
-<section><h2>Context</h2>
-<p>Inspired by BuzzFeed quizzes, this prototype asks a series of light questions. The total score places the person in one of three profiles: GenZ, Millenial or Boomer.</p></section>
-<section><h2>My approach</h2>
-<p>The first version worked but lacked rhythm: screens looked alike and progress was not visible enough. The second version adds a progress bar, visual feedback on choices and more expressive result screens.</p>
-<ul><li>A linear flow: question, choice, next question.</li><li>A score calculation that sets the profile.</li><li>A result screen made for sharing.</li></ul>
-<figure><img src="../assets/img/quizz-ecrans.webp" alt="Quiz screens: question, answer choice and result" width="1197" height="230" loading="lazy"></figure></section>
-<section><h2>The prototype</h2>
-<p>The prototype is clickable below. <a href="https://www.figma.com/design/tvxH4zWtjG3TJU2UzB0GSI/May-Margaux-Flora--Quizz?node-id=537-6854" rel="noopener">Open in Figma</a>.</p>
-<div class="embed"><iframe src="https://embed.figma.com/design/tvxH4zWtjG3TJU2UzB0GSI/May-Margaux-Flora--Quizz?node-id=537-6854&embed-host=share" title="Figma prototype of the interactive quiz" loading="lazy" allowfullscreen></iframe></div></section>
-<section><h2>Solution, advantages and limits</h2>
-<h3>Advantages</h3><ul><li>A short flow that is easy to understand.</li><li>Results that make you want to retake the test.</li></ul>
-<h3>Limits</h3><ul><li>Score calculation is simulated in the prototype.</li><li>Contrast on some screens needs review for accessibility.</li></ul></section>
+<section class="sec"><p class="eyebrow"><span>01</span> Context</p><h2>A quiz inspired by BuzzFeed</h2><p class="text">Inspired by BuzzFeed quizzes, this prototype asks a series of light questions. The total score places the person in one of three profiles: GenZ, Millenial or Boomer.</p></section><section class="sec"><p class="eyebrow"><span>02</span> Problem statement</p><h2>The starting question</h2><p class="lead">How can a quiz be playful enough that people reach the result, and clear enough that they share it?</p></section><section class="sec"><p class="eyebrow"><span>03</span> Research and approach</p><h2>The codes of a quiz</h2><div class="cards"><div class="card"><h3>BuzzFeed codes</h3><p>Light questions, recognisable results that are easy to share.</p></div><div class="card"><h3>A simple score</h3><p>The total of points places you in one of three profiles: GenZ, Millenial or Boomer.</p></div><div class="card"><h3>A linear flow</h3><p>Question, choice, next question, then result.</p></div></div></section><section class="sec"><p class="eyebrow"><span>04</span> Key insights</p><h2>What V1 showed</h2><ol class="insights"><li><span class="num" aria-hidden="true">1</span><strong>Rhythm first.</strong> Screens that look alike make people drop out.</li><li><span class="num" aria-hidden="true">2</span><strong>Show progress.</strong> A progress bar makes people want to finish.</li><li><span class="num" aria-hidden="true">3</span><strong>Reward every choice.</strong> Visual feedback on each answer brings the flow to life.</li></ol></section><section class="sec"><p class="eyebrow"><span>05</span> Solution</p><h2>From V1 to V2</h2><div class="cards"><div class="card"><p class="stamp">V1</p><p>A working flow, but with little rhythm.</p></div><div class="card"><p class="stamp">V2</p><p>Progress bar, visual feedback on choices and more expressive result screens.</p></div><div class="card"><p class="stamp">Results</p><p>Three profiles, GenZ, Millenial or Boomer, made to be shared.</p></div></div><figure><img src="../assets/img/quizz-ecrans.webp" alt="Quiz screens: question, answer choice and result" width="1197" height="230" loading="lazy"></figure><p><a href="https://www.figma.com/design/tvxH4zWtjG3TJU2UzB0GSI/May-Margaux-Flora--Quizz?node-id=537-6854" rel="noopener">Open in Figma</a></p><div class="embed"><iframe src="https://embed.figma.com/design/tvxH4zWtjG3TJU2UzB0GSI/May-Margaux-Flora--Quizz?node-id=537-6854&embed-host=share" title="Figma prototype of the interactive quiz" loading="lazy" allowfullscreen></iframe></div><div class="grid2"><div class="card card-plain"><h3>Advantages</h3><ul><li>A short flow that is easy to understand.</li><li>Results that make you want to retake the test.</li></ul></div><div class="card card-plain"><h3>Limits</h3><ul><li>Score calculation is simulated in the prototype.</li><li>Contrast on some screens needs review for accessibility.</li></ul></div></div></section><section class="sec"><p class="eyebrow"><span>06</span> Reflection and learnings</p><h2>Rhythm makes the quiz</h2><blockquote class="pull">A good quiz is won as much on rhythm as on questions.</blockquote><div class="cards cards-pink"><div class="card"><h3>Starting point</h3><p>A working V1, but screens that were too alike.</p></div><div class="card"><h3>Design decision</h3><p>Add a visible progress bar and feedback on every choice.</p></div><div class="card"><h3>Next step</h3><p>Calculate the real score and improve contrast.</p></div></div></section>
 <nav class="pagenav" aria-label="Pages"><a class="pn pn-prev" href="livre-cuisine.html" rel="prev"><span>←</span> Previous page<br><strong>Illustrated cookbook</strong></a><a class="pn pn-next" href="embellie.html" rel="next">Next page <span>→</span><br><strong>L&#x27;Embellie, a positive newspaper</strong></a></nav>
-</article>
 </main>
 <footer class="foot"><p>© 2026 Margaux Isambert · Portfolio made for the M1 DGI, UPHF</p></footer>
 <script src="../assets/js/main.js"></script>

@@ -17,15 +17,17 @@
 <link rel="stylesheet" href="../assets/css/style.css">
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
 </head>
-<body class="inner">
+<body class="inner contact">
 <a class="skip" href="#contenu">Skip to content</a>
 <header class="topbar">
 <a class="lang" href="../contact.html" hreflang="fr" lang="fr" aria-label="Lire cette page en français"><span >FR</span> | <span aria-current="true">EN</span></a>
 <button class="burger" type="button" aria-expanded="false" aria-controls="sommaire"><span class="burger-bars" aria-hidden="true"></span><span class="burger-text">Menu</span></button>
 </header>
 <div class="sommaire" id="sommaire" role="dialog" aria-modal="true" aria-labelledby="sommaire-titre" hidden>
-<div class="sommaire-page">
 <button class="sommaire-close" type="button">Close</button>
+<div class="sommaire-card">
+<img src="../assets/img/carnet-sommaire.webp" alt="" width="900" height="1269">
+<div class="sommaire-content">
 <h2 id="sommaire-titre">Contents</h2>
 <nav aria-label="Contents"><ol class="toc">
 <li><a href="index.html"><span class="t-label">Home</span><span class="t-dots" aria-hidden="true"></span><span class="t-page">1</span></a></li>
@@ -38,25 +40,53 @@
 </ol></nav>
 </div>
 </div>
+</div>
 <main id="contenu">
-<article class="page">
-
 <h1>Contact and CV</h1>
-
-
-<p class="lead">UX/UI designer in the M1 DGI at UPHF, I am looking for an internship as a product designer or UX/UI designer. Write to me, I am happy to reply.</p>
-
-<section class="contact-grid"><div><img class="portrait" src="../assets/img/portrait.webp" alt="Photograph of Margaux Isambert" width="1000" height="1333" loading="lazy"></div>
-<div><h2>About</h2>
-<p>I am Margaux Isambert, based in Rennes. During my bachelor's degree I was a communication and marketing apprentice at Intérieurs Privés Rennes. My background mixes content strategy, community management and graphic design. I am now aiming at UX/UI and product design.</p>
-<h2>Get in touch</h2>
-<ul class="contact-list"><li>Email: <a href="mailto:margauxisb.pro@gmail.com">margauxisb.pro@gmail.com</a></li><li>LinkedIn: <a href="https://www.linkedin.com/in/margaux-isambert/" rel="noopener">linkedin.com/in/margaux-isambert</a></li></ul>
-<h2>My CV</h2>
-<p><a class="btn" href="../assets/cv/cv-margaux-isambert-en.pdf">Download the CV (PDF, English)</a> <a class="btn btn-ghost" href="../assets/cv/cv-margaux-isambert-fr.pdf" hreflang="fr">Télécharger le CV (PDF, français)</a></p></div></section>
-<nav class="pagenav" aria-label="Pages"><a class="pn pn-prev" href="article-illustration-ux.html" rel="prev"><span>←</span> Previous page<br><strong>Article: Illustration and UX design</strong></a></nav>
-</article>
+<ul class="folders">
+<li><button class="folder f1" type="button" aria-expanded="false" aria-controls="info-1">
+<span class="folder-tab">My background</span>
+<span class="folder-body">
+<span class="polaroid"><img src="../assets/img/portrait.webp" alt="" width="1000" height="1333"></span>
+<img class="deco deco-clip" src="../assets/img/objet-pince.webp" alt="" width="240" height="240">
+<span class="hint" aria-hidden="true">Hover or tap ↗</span>
+<span class="folder-info" id="info-1"><strong>My background</strong>Bachelor's degree, then an apprenticeship at Intérieurs Privés Rennes (communication, marketing, social media). Today, M1 Graphic and Interaction Design at UPHF.</span>
+</span></button></li>
+<li><button class="folder f2" type="button" aria-expanded="false" aria-controls="info-2">
+<span class="folder-tab">My passions</span>
+<span class="folder-body">
+<span class="polaroid"><img src="../assets/img/photo-cabine-2.webp" alt="" width="180" height="300"></span>
+<img class="deco deco-pen" src="../assets/img/objet-stylo.webp" alt="" width="400" height="613">
+<span class="hint" aria-hidden="true">Hover or tap ↗</span>
+<span class="folder-info" id="info-2"><strong>My passions</strong>Illustration on Procreate, publishing and layout, 3D animation on Blender, interfaces and prototypes on Figma.</span>
+</span></button></li>
+<li><button class="folder f3" type="button" aria-expanded="false" aria-controls="info-3">
+<span class="folder-tab">Fun fact</span>
+<span class="folder-body">
+<span class="polaroid"><img src="../assets/img/photo-cabine-3.webp" alt="" width="180" height="300"></span>
+<img class="deco deco-charm" src="../assets/img/objet-charms.webp" alt="" width="260" height="330">
+<span class="hint" aria-hidden="true">Hover or tap ↗</span>
+<span class="folder-info" id="info-3"><strong>Fun fact</strong>I hand-drew all the illustrations of L'Embellie and of the cookbook.</span>
+</span></button></li>
+<li><button class="folder f4" type="button" aria-expanded="false" aria-controls="info-4">
+<span class="folder-tab">What I'm looking for</span>
+<span class="folder-body">
+<span class="polaroid"><img src="../assets/img/photo-cabine-1.webp" alt="" width="180" height="300"></span>
+<img class="deco deco-neck" src="../assets/img/objet-collier.webp" alt="" width="360" height="550">
+<span class="hint" aria-hidden="true">Hover or tap ↗</span>
+<span class="folder-info" id="info-4"><strong>What I'm looking for</strong>An internship as a product designer or UX/UI designer, in tech, social networks, streaming or communication.</span>
+</span></button></li>
+</ul>
+<section class="bottom" aria-label="About me and contact">
+<p class="intro-text">UX/UI designer in the M1 DGI at UPHF, based in Rennes. I like design that tells a story: my projects mix illustration, editorial work and digital products.</p>
+<p class="cta">
+<a class="btn btn-big" href="mailto:margauxisb.pro@gmail.com">Email me</a>
+<a class="btn btn-big btn-ghost" href="https://www.linkedin.com/in/margaux-isambert/" rel="noopener">LinkedIn</a>
+<a class="btn btn-cv" href="../assets/cv/cv-margaux-isambert-fr.pdf" aria-label="CV (PDF, français)" hreflang="fr">CV FR</a>
+<a class="btn btn-cv" href="../assets/cv/cv-margaux-isambert-en.pdf" aria-label="CV (PDF, English)">CV EN</a>
+</p>
+</section>
 </main>
-<footer class="foot"><p>© 2026 Margaux Isambert · Portfolio made for the M1 DGI, UPHF</p></footer>
 <script src="../assets/js/main.js"></script>
 </body>
 </html>

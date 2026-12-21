@@ -17,15 +17,17 @@
 <link rel="stylesheet" href="assets/css/style.css">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 </head>
-<body class="inner">
+<body class="inner contact">
 <a class="skip" href="#contenu">Aller au contenu</a>
 <header class="topbar">
 <a class="lang" href="en/contact.html" hreflang="en" lang="en" aria-label="Read this page in English"><span aria-current="true">FR</span> | <span >EN</span></a>
 <button class="burger" type="button" aria-expanded="false" aria-controls="sommaire"><span class="burger-bars" aria-hidden="true"></span><span class="burger-text">Menu</span></button>
 </header>
 <div class="sommaire" id="sommaire" role="dialog" aria-modal="true" aria-labelledby="sommaire-titre" hidden>
-<div class="sommaire-page">
 <button class="sommaire-close" type="button">Fermer</button>
+<div class="sommaire-card">
+<img src="assets/img/carnet-sommaire.webp" alt="" width="900" height="1269">
+<div class="sommaire-content">
 <h2 id="sommaire-titre">Sommaire</h2>
 <nav aria-label="Sommaire"><ol class="toc">
 <li><a href="index.html"><span class="t-label">Accueil</span><span class="t-dots" aria-hidden="true"></span><span class="t-page">1</span></a></li>
@@ -38,25 +40,53 @@
 </ol></nav>
 </div>
 </div>
+</div>
 <main id="contenu">
-<article class="page">
-
 <h1>Contact et CV</h1>
-
-
-<p class="lead">Designer UX/UI en M1 DGI à l'UPHF, je recherche un stage de product designer ou d'UX/UI designer. Écrivez-moi, je réponds volontiers.</p>
-
-<section class="contact-grid"><div><img class="portrait" src="assets/img/portrait.webp" alt="Photographie de Margaux Isambert" width="1000" height="1333" loading="lazy"></div>
-<div><h2>À propos</h2>
-<p>Je m'appelle Margaux Isambert, je vis à Rennes. Pendant mon bachelor, j'ai été apprentie chargée de communication et marketing chez Intérieurs Privés Rennes. Mon parcours mêle stratégie de contenu, community management et design graphique. Je vise désormais l'UX/UI et le product design.</p>
-<h2>Me joindre</h2>
-<ul class="contact-list"><li>E-mail&nbsp;: <a href="mailto:margauxisb.pro@gmail.com">margauxisb.pro@gmail.com</a></li><li>LinkedIn&nbsp;: <a href="https://www.linkedin.com/in/margaux-isambert/" rel="noopener">linkedin.com/in/margaux-isambert</a></li></ul>
-<h2>Mon CV</h2>
-<p><a class="btn" href="assets/cv/cv-margaux-isambert-fr.pdf">Télécharger le CV (PDF, français)</a> <a class="btn btn-ghost" href="assets/cv/cv-margaux-isambert-en.pdf" hreflang="en">Download the CV (PDF, English)</a></p></div></section>
-<nav class="pagenav" aria-label="Pages"><a class="pn pn-prev" href="article-illustration-ux.html" rel="prev"><span>←</span> Page précédente<br><strong>Article : Illustration et UX design</strong></a></nav>
-</article>
+<ul class="folders">
+<li><button class="folder f1" type="button" aria-expanded="false" aria-controls="info-1">
+<span class="folder-tab">Mon parcours</span>
+<span class="folder-body">
+<span class="polaroid"><img src="assets/img/portrait.webp" alt="" width="1000" height="1333"></span>
+<img class="deco deco-clip" src="assets/img/objet-pince.webp" alt="" width="240" height="240">
+<span class="hint" aria-hidden="true">Survole ou clique ↗</span>
+<span class="folder-info" id="info-1"><strong>Mon parcours</strong>Bachelor, puis apprentissage chez Intérieurs Privés Rennes (communication, marketing, réseaux sociaux). Aujourd'hui, M1 Design Graphique et d'Interaction à l'UPHF.</span>
+</span></button></li>
+<li><button class="folder f2" type="button" aria-expanded="false" aria-controls="info-2">
+<span class="folder-tab">Mes passions</span>
+<span class="folder-body">
+<span class="polaroid"><img src="assets/img/photo-cabine-2.webp" alt="" width="180" height="300"></span>
+<img class="deco deco-pen" src="assets/img/objet-stylo.webp" alt="" width="400" height="613">
+<span class="hint" aria-hidden="true">Survole ou clique ↗</span>
+<span class="folder-info" id="info-2"><strong>Mes passions</strong>L'illustration sur Procreate, l'édition et la mise en page, l'animation 3D sur Blender, les interfaces et les prototypes sur Figma.</span>
+</span></button></li>
+<li><button class="folder f3" type="button" aria-expanded="false" aria-controls="info-3">
+<span class="folder-tab">Fun fact</span>
+<span class="folder-body">
+<span class="polaroid"><img src="assets/img/photo-cabine-3.webp" alt="" width="180" height="300"></span>
+<img class="deco deco-charm" src="assets/img/objet-charms.webp" alt="" width="260" height="330">
+<span class="hint" aria-hidden="true">Survole ou clique ↗</span>
+<span class="folder-info" id="info-3"><strong>Fun fact</strong>J'ai dessiné à la main toutes les illustrations de L'Embellie et du livre de cuisine.</span>
+</span></button></li>
+<li><button class="folder f4" type="button" aria-expanded="false" aria-controls="info-4">
+<span class="folder-tab">Ce que je cherche</span>
+<span class="folder-body">
+<span class="polaroid"><img src="assets/img/photo-cabine-1.webp" alt="" width="180" height="300"></span>
+<img class="deco deco-neck" src="assets/img/objet-collier.webp" alt="" width="360" height="550">
+<span class="hint" aria-hidden="true">Survole ou clique ↗</span>
+<span class="folder-info" id="info-4"><strong>Ce que je cherche</strong>Un stage de product designer ou d'UX/UI designer, dans la tech, les réseaux sociaux, le streaming ou la communication.</span>
+</span></button></li>
+</ul>
+<section class="bottom" aria-label="Présentation et contact">
+<p class="intro-text">Designer UX/UI en M1 DGI à l'UPHF, basée à Rennes. J'aime que le design raconte quelque chose&nbsp;: mes projets mêlent illustration, éditorial et produit numérique.</p>
+<p class="cta">
+<a class="btn btn-big" href="mailto:margauxisb.pro@gmail.com">Me contacter par e-mail</a>
+<a class="btn btn-big btn-ghost" href="https://www.linkedin.com/in/margaux-isambert/" rel="noopener">LinkedIn</a>
+<a class="btn btn-cv" href="assets/cv/cv-margaux-isambert-fr.pdf" aria-label="CV (PDF, français)">CV FR</a>
+<a class="btn btn-cv" href="assets/cv/cv-margaux-isambert-en.pdf" aria-label="CV (PDF, English)" hreflang="en">CV EN</a>
+</p>
+</section>
 </main>
-<footer class="foot"><p>© 2026 Margaux Isambert · Portfolio réalisé dans le cadre du M1 DGI, UPHF</p></footer>
 <script src="assets/js/main.js"></script>
 </body>
 </html>
