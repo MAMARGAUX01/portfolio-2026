@@ -45,7 +45,7 @@
     update();
   });
 
-  var folders = document.querySelectorAll('.citem');
+  var folders = document.querySelectorAll('.citem:not(.fixed)');
   function closeFolders() {
     folders.forEach(function (o) {
       o.classList.remove('open');
@@ -54,14 +54,16 @@
   }
   folders.forEach(function (f) {
     var tab = f.querySelector('.ctab');
-    tab.addEventListener('click', function () {
+    function toggle() {
       var open = f.classList.contains('open');
       closeFolders();
       if (!open) {
         f.classList.add('open');
         tab.setAttribute('aria-expanded', 'true');
       }
-    });
+    }
+    tab.addEventListener('click', toggle);
+    f.querySelector('.cbody').addEventListener('click', toggle);
   });
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape' && menu.hidden) { closeFolders(); }
