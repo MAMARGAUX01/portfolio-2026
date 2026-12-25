@@ -339,3 +339,6 @@ body.contact{height:auto;overflow:auto}
 .cmpimg{margin:14px 0 0}
 .cmpimg img{border:0;border-radius:12px;background:#fff;box-shadow:0 4px 12px rgba(57,47,41,.2)}
 @media (max-width:720px){.shots{gap:8px}.shots img{border-width:4px}.shots-cap{font-size:22px}}
+
+figure.video{margin:26px 0 4px}
+figure.video video{display:block;width:100%;height:auto;border:8px solid #fff;border-radius:2px;background:#fffdf4;box-shadow:0 8px 20px rgba(57,47,41,.28)}
