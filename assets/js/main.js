@@ -69,3 +69,16 @@
     if (e.key === 'Escape' && menu.hidden) { closeFolders(); }
   });
 })();
+(function () {
+  document.querySelectorAll('.embed-gate button[data-src]').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var box = b.closest('.embed');
+      var f = document.createElement('iframe');
+      f.src = b.getAttribute('data-src');
+      f.title = b.getAttribute('data-title');
+      f.setAttribute('allowfullscreen', '');
+      box.textContent = '';
+      box.appendChild(f);
+    });
+  });
+})();

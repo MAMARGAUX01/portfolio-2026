@@ -32,8 +32,8 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #fff;
 .toc{list-style:none;margin:0;padding:0}
 .toc li{margin:.55em 0}
 .toc a{display:flex;align-items:baseline;gap:8px;padding:.1em 0;color:#392f29;text-decoration:none;font-size:min(5vw,3.35svh);line-height:1.15}
-.toc a:hover,.toc a:focus-visible{background:linear-gradient(transparent 50%,#f2cbe5 50%)}
-.toc a[aria-current]{background:linear-gradient(transparent 50%,#f2cbe5 50%)}
+.toc a:hover,.toc a:focus-visible{background:linear-gradient(transparent 28%,#f2cbe5 28% 84%,transparent 84%)}
+.toc a[aria-current]{background:linear-gradient(transparent 28%,#f2cbe5 28% 84%,transparent 84%)}
 .t-dots{flex:1;min-width:16px;border-bottom:3px dotted #392f29;transform:translateY(-.2em)}
 .t-page{min-width:1em;text-align:right}
 
@@ -162,12 +162,15 @@ figure img{border:10px solid #fff;border-radius:2px;background:#fff;width:100%;b
 .sec{padding:0 0 56px;margin:0 0 56px;border-bottom:3px dotted rgba(57,47,41,.5)}
 .sec:last-child{border-bottom:0;margin-bottom:0}
 .sec h2{font-size:52px;margin:0 0 26px}
-.sec h2 span{background:linear-gradient(transparent 62%,#f2cbe5 62%);padding:0 8px;margin-left:-8px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.sec h2{line-height:1.3}
+.sec h2 span{background:linear-gradient(transparent 66%,#f2cbe5 66% 92%,transparent 92%);padding:0 .15em;margin-left:-.15em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.sec mark,.art mark{background:#f2cbe5;color:inherit;padding:.04em .22em;margin:0 -.04em;border-radius:3px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.sec em{font-style:italic}
 .sec h3{font-size:32px;margin:0 0 10px}
 .sec p{font-size:19px;line-height:1.75;margin:0 0 18px}
 .sec p.lead{font-size:24px;line-height:1.55}
 .sec p.quote{font-family:"Caveat",cursive;font-weight:700;font-size:46px;line-height:1.1;margin:0 0 24px}
-.sec strong{font-weight:400;background:linear-gradient(transparent 60%,#f2cbe5 60%)}
+.sec strong{font-weight:700;background:none}
 .rows{list-style:none;margin:20px 0 0;padding:0}
 .rows li{display:grid;grid-template-columns:210px minmax(0,1fr);gap:28px;padding:16px 0;border-top:2px dashed rgba(57,47,41,.38);font-size:19px;line-height:1.6}
 .rows li:first-child{border-top:0;padding-top:0}
@@ -342,3 +345,32 @@ body.contact{height:auto;overflow:auto}
 
 figure.video{margin:26px 0 4px}
 figure.video video{display:block;width:100%;height:auto;border:8px solid #fff;border-radius:2px;background:#fffdf4;box-shadow:0 8px 20px rgba(57,47,41,.28)}
+
+/* sommaire : projets et autres pages */
+.toc li[data-g]{position:relative;margin-top:1.5em}
+.toc li[data-g]::before{content:attr(data-g);display:block;margin:0 0 .15em;font-family:"Alice",Georgia,serif;font-size:min(3.2vw,1.9svh);font-weight:400;letter-spacing:.18em;text-transform:uppercase;color:#392f29;opacity:.8}
+.toc li.toc-proj a{font-size:min(5vw,3.25svh)}
+.toc li.toc-more a,.toc li.toc-home a{font-size:min(4.4vw,2.9svh);font-weight:700}
+.toc li.toc-more a .t-label,.toc li.toc-home a .t-label{font-style:italic}
+.toc li.toc-more a .t-dots,.toc li.toc-home a .t-dots{border-bottom-width:2px;border-bottom-style:dashed}
+.toc li.toc-proj{margin:.35em 0}
+.toc li.toc-more{margin:.3em 0}
+/* retour en haut */
+.totop-row{display:flex;justify-content:flex-end;max-width:1180px;margin:56px auto 0;padding:0 32px}
+.totop{display:inline-flex;padding:8px;border-radius:10px;transition:transform .2s}
+.totop:hover,.totop:focus-visible{transform:translateY(-6px)}
+.totop:focus-visible{outline:3px solid #392f29;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.totop{transition:none}.totop:hover,.totop:focus-visible{transform:none}}
+@media (max-width:700px){.totop-row{padding:0 16px;margin-top:40px}}
+
+/* aperçu Figma chargé au clic */
+.embed-gate{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:24px;text-align:center;background:#fffdf7}
+.embed-gate button.btn{font:inherit;font-size:18px;cursor:var(--cur);margin:0}
+.embed-gate p{margin:0;max-width:34em;font-size:16px;line-height:1.5}
+/* pied de page et mentions */
+.foot p{margin:0 0 6px}
+.foot-legal a{color:#392f29;text-underline-offset:3px}
+.foot-legal a:hover{background:#f2cbe5}
+.toc-legal{margin:1.1em 0 0;font-family:"Alice",Georgia,serif;font-size:min(3.6vw,2.1svh);font-weight:400}
+.toc-legal a{color:#392f29;text-underline-offset:3px}
+.legal .sec p{max-width:64ch}

@@ -1,4 +1,8 @@
+# Configuration principale
 User-agent: *
 Allow: /
+Disallow: /portfolio-2026/mentions-legales
+Disallow: /portfolio-2026/en/mentions-legales
 
+# Sitemap
 Sitemap: https://mamargaux01.github.io/portfolio-2026/sitemap.xml
