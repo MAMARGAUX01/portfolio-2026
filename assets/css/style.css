@@ -22,12 +22,12 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #fff;
 .burger-bars{display:block;width:24px;height:16px;border-top:2px solid #2b1215;border-bottom:2px solid #2b1215;position:relative}
 .burger-bars::after{content:"";position:absolute;left:0;right:0;top:5px;border-top:2px solid #2b1215}
 
-/* ---------- barre du haut sur les pages intérieures ---------- */
+
 .inner .topbar{left:0;right:0;top:0;padding:16px 32px;background:#f3ecdc;box-shadow:0 1px 0 rgba(43,18,21,.18);justify-content:flex-end}
 .lang,.burger{border:1px solid rgba(43,18,21,.25)}
 .burger:hover,.lang:hover{background:#f2cbe5}
 
-/* ---------- sommaire : panneau latéral ---------- */
+
 .sommaire{position:fixed;inset:0;z-index:1000;background:rgba(43,18,21,.5);display:flex;justify-content:flex-end}
 .sommaire[hidden]{display:none}
 .sommaire-card{position:relative;width:min(100vw,440px);height:100%;overflow-y:auto;background:#2b1215;border-left:1px solid rgba(230,205,161,.45);box-shadow:-12px 0 32px rgba(0,0,0,.35);padding:88px 40px 40px;box-sizing:border-box}
@@ -100,7 +100,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #fff;
 @media (max-width:720px){.s-sub{left:35.90%;top:34.36%}}
 body.home{height:100svh;overflow:hidden}
 
-/* ---------- pages intérieures ---------- */
+
 .inner main{padding:116px 48px 40px;max-width:1180px;margin:0 auto}
 .inner h1,.inner h2,.inner h3{font-family:"Fraunces",Georgia,serif;font-weight:600;color:#2b1215;line-height:1.12;letter-spacing:-.012em;margin:0;text-wrap:balance;overflow-wrap:break-word}
 .inner p,.inner li{text-wrap:pretty;overflow-wrap:break-word}
@@ -216,7 +216,7 @@ figure.video video{display:block;width:100%;height:auto;border:8px solid #fff;ba
 .totop:hover,.totop:focus-visible{transform:translateY(-6px)}
 .totop:focus-visible{outline:3px solid #2b1215;outline-offset:2px;box-shadow:none}
 
-/* ---------- contact ---------- */
+
 .contact-head{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:72px;align-items:center;margin:0 0 56px}
 .contact-head .intro-text{margin:18px 0 0;max-width:560px;font-size:18px;line-height:1.65}
 .contact-head .cta{margin:28px 0 0;display:flex;flex-wrap:wrap;gap:12px}
@@ -262,7 +262,7 @@ figure.video video{display:block;width:100%;height:auto;border:8px solid #fff;ba
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.obj,.tip,.totop{transition:none}.obj:hover,.obj:focus-visible,.totop:hover,.totop:focus-visible,.strip:hover,.strip:focus-visible{transform:none}}
 
-/* logo animé en haut à gauche */
+
 .logo{display:block;margin-right:auto;line-height:0;border-radius:12px;flex:none}
 .logo img{width:auto;height:56px}
 .logo-still{display:none}
@@ -272,7 +272,6 @@ figure.video video{display:block;width:100%;height:auto;border:8px solid #fff;ba
 
 .foot .totop path{stroke:#e6cda1}
 
-/* fond crème sur les pages intérieures */
 body.inner{background:#f3ecdc;color:#2b1215}
 .inner a:focus-visible,.inner button:focus-visible{outline-color:#2b1215}
 .inner .sommaire a:focus-visible,.inner .sommaire button:focus-visible,.inner .foot a:focus-visible{outline-color:#f2cbe5}
@@ -280,7 +279,6 @@ body.inner{background:#f3ecdc;color:#2b1215}
 .meta{background:#ecdcb8}
 .sec code{background:rgba(43,18,21,.07)}
 
-/* ---------- contact : dossier bordeaux, languettes intégrées (ordinateur) et cartes à swiper (mobile) ---------- */
 :root{--grain2:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .4 0 0 0 0 .3 0 0 0 0 .15 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E")}
 .c-grid{display:grid;grid-template-columns:minmax(380px,1fr) 640px;gap:24px;align-items:center}
 .c-intro h1{font-size:58px;margin:0 0 22px}
