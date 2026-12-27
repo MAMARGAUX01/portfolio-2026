@@ -1,6 +1,6 @@
 # Portfolio 2026 · Margaux Isambert
 
-Voici mon portfolio, réalisé pour mon M1 Design Graphique et d'Interaction à l'Université Polytechnique des Hauts-de-France. Je cherche un stage de M1 en product design et en design d'interface.
+Voici mon portfolio, réalisé pour mon M1 Design Graphique et d'Interaction à l'Université Polytechnique des Hauts-de-France. Je recherche un stage de M1 en product design et en design d'interface.
 
 Le site est en ligne ici : https://mamargaux01.github.io/portfolio-2026/
 
